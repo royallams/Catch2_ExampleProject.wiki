@@ -9,7 +9,7 @@ Else you can directly build with your own build methods.
 
 
 If you already have QT installed :- 
-1) Start the QT IDE ->Open the project ->select Catch2_TestProject.pro file .
+1) Start the QT IDE ->Open the project ->select Catch2_TestProject.pro file->Configure Project.
 2) Build (Ctrl+B) and Run(Ctrl +R).
 
 
